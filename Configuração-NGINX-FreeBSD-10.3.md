@@ -1,4 +1,4 @@
-**1.: **Para que possamos realizar a instalação do Nginx iremos efetuar o download do pacote pré-compilado através do comando pkg:
+**1.:** Para que possamos realizar a instalação do Nginx iremos efetuar o download do pacote pré-compilado através do comando pkg:
 
 root@master:~ # pkg install nginx
 
